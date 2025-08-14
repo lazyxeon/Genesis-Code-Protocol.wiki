@@ -1,121 +1,184 @@
-# GRCP Wiki Home
+# GCP Wiki Home (V47.2)
 
-Welcome to the Genesis Recursive Code Protocol (GRCP) Wiki! This is your comprehensive guide to understanding, using, and contributing to GRCP — an AI-native framework for autonomous invention, refinement, and deployment. GRCP evolves AI from mere code generation to full-cycle innovation, with built-in recursion, ethical safeguards, and realism checks.
+Welcome to the **Genesis Code Protocol (GCP)** — formerly GRCP. GCP is an AI-native invention protocol that runs entirely in an LLM chat, producing field-test-ready results under checkpoint-gated governance.
 
-As of August 12, 2025, GRCP has reached v47 ("Worth-It Realism Edition"), incorporating features like problem worthiness sprints, expected-value models (EVM), risk-tiered execution, and continuous assurance. This Wiki is community-editable; feel free to improve it via pull requests or direct edits.
-
-## Table of Contents
-
-- [Getting Started](#getting-started)
-- [Protocol Overview](#protocol-overview)
-- [Key Variants](#key-variants)
-- [Notable Inventions](#notable-inventions)
-- [CLI and Tools](#cli-and-tools)
-- [Notebooks and Demos](#notebooks-and-demos)
-- [Ethical and Security Guidelines](#ethical-and-security-guidelines)
-- [Contributing to GRCP](#contributing-to-grcp)
-- [FAQ](#faq)
-- [Changelog Summary](#changelog-summary)
-
-(For full repo structure, see [README.md](../README.md). To edit this Wiki, use GitHub's Wiki interface or clone the repo.)
-
-## Getting Started
-
-GRCP is LLM-agnostic and runs by feeding protocol files into models like Grok 4, GPT-5, or Claude 3.5.
-
-### Installation
-1. Clone the repo: `git clone https://github.com/lazyxeon/Genesis-Recursive-Code-Protocol-.git`
-2. Install dependencies: `pip install -r requirements.txt` (for auxiliary tools like simulations).
-3. Load a protocol (e.g., v47.md) into your LLM.
-4. Prompt example: "Run GRCP v47 with risk tier R2: Invent a sustainable energy optimizer."
-
-See [Requirements.md](../Documents/Requirements.md) for LLM and env details.
-
-### Quick Run
-- Use CLI: `python CLI Bundle/gcp_cli.py --version 47 --prompt "Your idea" --full-run`
-- For notebooks: Open in Jupyter, e.g., [Adaptive QoS Allocator.ipynb](../Notebooks/Adaptive%20QoS%20Allocator.ipynb)
-
-## Protocol Overview
-
-GRCP follows a recursive, phased workflow:
-1. **Phase -1**: Problem discovery and worth-it sprint (EVM, non-tech alternatives).
-2. **Phase 0**: Domain profiling and risk tiering.
-3. **Discovery**: ToT ideation and baselines.
-4. **Refinement**: Debates, mutations.
-5. **Synthesis**: Code generation and simulation.
-6. **Validation**: Benchmarks, audits.
-7. **Productization**: Deployment-ready outputs.
-8. **Assurance**: Continuous monitoring and rollbacks.
-
-See [Charts.md](../Charts.md) for flowcharts and timelines.
-
-## Key Variants
-
-GRCP variants build progressively. Full files in [GRCP most recent variants/](../GRCP%20most%20recent%20variants/).
-
-| Version | Edition | Highlights | Link |
-|---------|---------|------------|------|
-| v9 | Recursive Emergence | AdaptiveTopoNet, ontological proxies | [V09.md](../GRCP%20most%20recent%20variants/V09.md) |
-| v10 | Agentic Quantum | Quantum-inspired search, autonomy | [V10.md](../GRCP%20most%20recent%20variants/V10.md) |
-| v11 | Neuroscience-MultiModal | Multimodal fusion | [V11.md](../GRCP%20most%20recent%20variants/V11.md) |
-| ... | ... | ... | ... |
-| v43.7 | REA Edition | Mutation refinements | [V43.7.md](../GRCP%20most%20recent%20variants/V43.7.md) |
-| v45.6 | Performance-First | Optimization gates | [V45.6.md](../GRCP%20most%20recent%20variants/V45.6.md) |
-| v46 | IRONCLAD FIELD-TEST | Field-readiness, provenance | [V46.md](../GRCP%20most%20recent%20variants/V46.md) |
-| v47 | WORTH-IT REALISM | EVM, continuous assurance | [V47.md](../GRCP%20most%20recent%20variants/V47.md) |
-
-Changelog: [Changelog.md](../GRCP%20most%20recent%20variants/Changelog.md)
-
-## Notable Inventions
-
-GRCP has produced inventions like:
-- **AlloyScript**: AI-native lang with 40-43% perf gains. See [Alloyscript.py](../Notebooks/Alloyscript.py).
-- **EV Charging Optimizer**: v47 run reducing wait times. Full: [Known EV issue Full Run, GCPv47.md](../Notebooks/Full%20Runs/Known%20EV%20issue%20Full%20Run%2C%20GCPv47.md).
-- **Quantum Harnesser**: Optimization tools. [Quantum Mechanics Full Run.md](../Notebooks/Full%20Runs/Quantum%20Mechanics%20Full%20Run.md).
-- Others: See master list [A Complete Full runs, Full Inventions Master List(no order).md](../Notebooks/A%20Complete%20Full%20runs%2C%20Full%20Inventions%20Master%20List(no%20order).md).
-
-## CLI and Tools
-
-Automate runs with the CLI Bundle. See [CLI_Readme.md](../CLI%20Bundle/Readme.md) for details.
-
-- Main: [gcp_cli.py](../CLI%20Bundle/gcp_cli.py)
-- Phases: [phase1.py](../CLI%20Bundle/phase1.py), etc.
-- Utils: [audit_utils.py](../CLI%20Bundle/audit_utils.py)
-
-## Notebooks and Demos
-
-Hands-on examples in [Notebooks/](../Notebooks/):
-- [Adaptive QoS Allocator.ipynb](../Notebooks/Adaptive%20QoS%20Allocator.ipynb)
-- [JACCO.ipynb](../Notebooks/JACCO.ipynb)
-- [MOSAIC.ipynb](../Notebooks/MOSAIC.ipynb)
-- Full Runs subfolder: EV, Quantum, Solar, Latch.
-
-## Ethical and Security Guidelines
-
-GRCP emphasizes ethics:
-- Proxies for emergence/personhood.
-- Fairness deltas in audits.
-- Security: See [SECURITY.md](../SECURITY.md) for vulnerability reporting.
-
-Analyses: [AI Grok Critical Analysis GCP V46.md](../Documents/AI%20Grok%20Critical%20Analysis%20GCP%20V46.md), etc.
-
-## Contributing to GRCP
-
-Follow [Contributing.md](../Contributing.md). Use templates for issues/PRs.
-
-## FAQ
-
-- **How to run v47?** Load [V47.md](../GRCP%20most%20recent%20variants/V47.md) into LLM and prompt with risk tier.
-- **Dependencies?** See [Requirements.md](../Documents/Requirements.md).
-- **Custom variants?** Fork and add to GRCP most recent variants/.
-
-## Changelog Summary
-
-See full [Changelog.md](../GRCP%20most%20recent%20variants/Changelog.md) for details from v9 to v47.
+**Status:** V47.2 (Dual-Mode + Renumbered Flow)  
+**Repo:** See README for badges, install, and repo map.
 
 ---
 
-*(To add more Wiki pages, create them via GitHub: e.g., "Protocol-Overview" for deep dives. Edit this Home page as needed.)*
+## Quick Start (LLM-Only)
+Upload the V47.2 manual to your model and paste:
 
-Usable on Major LLM's Grok/Claude/Chatgpt/Gemini. Personally found GPT to have smoothest and best workflow when running.
+Initiate GCP and Run Spark: <your idea>.
+Mode: <Full Run | Auto>.
+Risk Tier: <R1 | R2 | R3>.
+Objective: <success criteria>.
+Constraints: <hard/soft>.
+Deliverables: <code/docs/field kit/etc>.
 
+markdown
+Copy
+Edit
+
+At each checkpoint, respond with:
+- `proceed 1` • `branch Phase <n>` • `return C#.#` • `end & export`
+
+> Tip: Use a short **Run ID** (e.g., `S42`) to prefix artifacts/ledgers.
+
+---
+
+## What GCP Is
+A single protocol that guides an LLM from **idea → simulate → validate → productize → assure**, using evidence, baselines, and governance gates. It supports **Full Run** (stop at every gate) and **Auto Mode** (continues, pausing at critical gates). :contentReference[oaicite:2]{index=2}
+
+**Why GCP**
+- **Evidence > vibes:** worth-it modeling, realistic baselines, tails (p50/p95/p99)  
+- **Security & compliance:** SBOM, signing/attestations, SPDX licensing  
+- **Continuous Assurance:** canary → shadow → drift → TTL & re-verify → rollback :contentReference[oaicite:3]{index=3}
+
+---
+
+## Navigate the Wiki
+- [[Explanation of Protocol Components]] — methods & governance used in GCP
+- [[Full AI deep dive of  Github Repo and all things GCP related]] — phase-by-phase operations
+- [[GCP V48 — Standalone Overview & Migration]] — **new** (proposed) V48 page
+
+> For repo structure, notebooks/CLI, and links to protocol variants, see the repository README and file tree.
+
+---
+
+## Version Snapshot (V47.2)
+**Key additions over V47.1**
+- **Dual Modes:** Full Run & Auto Mode  
+- **Universal Checkpoint Banner** (Context Recap, Next Moves, copy-commands)  
+- **Renumbered flow** for better decision cadence  
+- **Graph-Enhanced Reasoning (optional)** hooks (cluster/gap/centrality) :contentReference[oaicite:4]{index=4}
+
+---
+
+## Contributing
+See `CONTRIBUTING.md` and open PRs to improve docs, examples, and templates.
+
+## FAQ
+- **Do I need tools?** No. The protocol runs in chat; CLI/Notebooks are accelerators.
+- **Auto chose wrong?** `return C#.#` and switch to Full Run for that section.
+- **Stats too weak?** Increase N/seeds; add non-parametrics and tails.
+2) Explanation of Protocol Components → GCP Methods & Components (V47.2)
+Replaces your current methods page with a clean, linkable reference. Preserves your structure, tightens copy, and adds consistent headings. 
+GitHub
+
+markdown
+Copy
+Edit
+# GCP Methods & Components (V47.2)
+
+This page explains the **methods alloyed into GCP**: reasoning systems, decision science, testing, safety, privacy, security, optimization, governance gates, and continuous assurance.
+
+## Index
+- [Reasoning Systems](#reasoning-systems-cot-tot-debate-reflexion-graph)
+- [Planning & Decomposition](#planning--decomposition-task-graphs-hierarchies-roles)
+- [Evidence & Statistics](#evidence--statistics-power-tails-replication-seeds)
+- [Worth-It Realism](#worth-it-realism-baselines-evwis-four-fit-no-go)
+- [Testing](#testing-unit-integration-property-based-metamorphic-fuzz)
+- [Adversarial Safety](#adversarial-safety-attacks--red-teaming)
+- [Fairness & Privacy](#fairness--privacy-metrics-dpia-re-id-defenses)
+- [Security & Supply Chain](#security--supply-chain-sbom-signatures-sastdast-repro-builds)
+- [Simplicity & Optimization](#simplicity--optimization-c84--c85-perf-pareto)
+- [Continuous Assurance](#continuous-assurance-canary-shadow-drift-ttl-rollback)
+- [Productization](#productization-apisclis-config-versioning-semver)
+- [Graph-Enhanced Reasoning](#graph-enhanced-reasoning)
+- [Checkpoint-Gate UX](#checkpoint-gate-ux)
+- [Risk-Tiered Lanes](#risk-tiered-lanes)
+- [Decision Science](#decision-science-forecasting-calibration-brier)
+- [Measurement](#measurement-kpis-p50p95p99-energycost-tco)
+- [Minimal-Intervention Track](#minimal-intervention-track)
+- [Human Factors](#human-factors--adoption)
+- [Templates & Ledgers](#templates--ledgers)
+- [FAQ](#faq)
+- [Glossary](#glossary)
+
+---
+
+## Reasoning Systems (CoT, ToT, Debate, Reflexion, Graph)
+- **CoT** for internal decomposition; publish summaries at checkpoints.
+- **ToT** via Phase-4 Branch Tree; prune/select alternatives.
+- **Dual-Scientist Debate**: proponent vs skeptic cite ledgers before C7/C8.
+- **Reflexion**: log errors; adapt prompts/assumptions.
+- **Graph-Enhanced** (optional): small knowledge/causal graphs improve influence mining, hypothesis selection, and assumption criticality.
+
+## Planning & Decomposition (Task Graphs, Hierarchies, Roles)
+- Task graphs track phase/artifact deps; enables Branch/Return.
+- Hierarchy: goal → modules → components → functions → tests.
+- Roles (virtual team): Planner, Inventor, Engineer, Adversary, Optimizer, Productizer, Operator, Auditor — all cite ledgers, not opinions.
+
+## Evidence & Statistics (Power, Tails, Replication, Seeds)
+- **R1:** N≥15 / seeds≥5 • **R2:** N≥30 / ≥10 • **R3:** N≥50 / ≥20.  
+- Non-parametrics on medians; report **p50/p95/p99**; CIs + effect sizes.
+- Always compare **Do-Nothing / Non-Tech / Minimal-Tech / SOTA**.
+
+## Worth-It Realism (Baselines, EV/WIS, Four-Fit, No-Go)
+- EV/WIS thresholds: **≥0.6 (R1), ≥0.7 (R2), ≥0.8 (R3)** at **C−0.5**.
+- **Four-Fit**: Problem–User/World and Solution–Problem/Capability.
+- **No-Go memo** is a valid outcome with a non-tech path.
+
+## Testing (Unit, Integration, Property-Based, Metamorphic, Fuzz)
+- Unit/Integration with invariants and pre/postconditions.
+- **PBT** for invariants; **Metamorphic** for ML/heuristic transformations.
+- **Fuzz** prompts/APIs; **Mutation** to harden tests.
+
+## Adversarial Safety (Attacks & Red Teaming)
+- Threats: Indirect Prompt Injection, jailbreaks, data poisoning, evasion, exfiltration.
+- Defenses: sandboxing, allowlists, sanitation, validation, budgets/timeouts, secrets hygiene.
+- Red-team harness; dual-sign waivers; verify fixes at **C7/C7.Sigma**.
+
+## Fairness & Privacy (Metrics, DPIA, Re-ID Defenses)
+- Choose parity metrics per domain; **≤0.5%** absolute regression unless waived.
+- DPIA/retention/erasure; re-id checks; synthetic data with caution.
+- Output: `Fairness_Privacy.md` (metrics, slices, mitigations, residual risk).
+
+## Security & Supply Chain (SBOM, Signatures, SAST/DAST, Repro Builds)
+- SPDX SBOM; signatures/attestations; SAST/DAST/Secrets; CVE gating.
+- Reproducible builds; lockfiles; compliance ledger entries.
+
+## Simplicity & Optimization (C8.4 → C8.5, Perf Pareto)
+- **C8.4:** Remove non-essentials; show no regression.  
+- **C8.5:** Profile CPU/mem/energy/cost; optimize; re-benchmark.
+
+## Continuous Assurance (Canary, Shadow, Drift, TTL, Rollback)
+- Canary + shadow comparisons; **drift** signals; evidence **TTL** and re-verify cadence; automatic rollback.
+
+## Productization (APIs/CLIs, Config, Versioning — SemVer)
+- Minimal stable interfaces; telemetry hooks; compat tests; runbooks & rollback plan.
+
+## Graph-Enhanced Reasoning
+- Use when causal complexity/stakeholders are high; export simple node/edge outlines with centrality/gaps.
+
+## Checkpoint-Gate UX
+- Universal banner (Context Recap + Next Moves + commands).
+- **Full Run vs Auto:** FRM stops at every checkpoint; AM continues, pausing at critical gates; always log auto decisions.
+
+## Risk-Tiered Lanes
+- **R1:** integrity-lite • **R2:** full integrity + SBOM/signing • **R3:** FMEA/STPA/GSN/DPIA/HIL; CE required.
+
+## Decision Science (Forecasting, Calibration, Brier)
+- Log probability forecasts; track **Brier** scores; compute EV/WIS.
+
+## Measurement (KPIs, p50/p95/p99, Energy/Cost, TCO)
+- Prioritize user-experience tails and total-cost impacts.
+
+## Minimal-Intervention Track
+- Prefer smallest effective change; advisory-only modes and phased flags.
+
+## Human Factors & Adoption
+- **C6.9**: serviceability, training, change mgmt, documentation clarity, TCO fit.
+
+## Templates & Ledgers
+- Initiation / Checkpoint commands; Ledgers: Run, Decision, Assumption, Evidence, Benchmark, Optimization, Risk/Safety, Compliance.
+
+## FAQ
+- Tunnel vision → add graphs/baselines.  
+- Stats weak → increase N/seeds; non-parametrics; tails.  
+- Auto misstep → `return C#.#`, switch to Full Run.
+
+## Glossary
+Spark (prompt) • WIS • C-Gates • CE • PBT • SBOM
