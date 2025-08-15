@@ -1,4 +1,4 @@
-# GCP V49 — Current Edition
+
 
 **Status:** Current release (V49).  
 **Scope:** AI-native invention protocol with gate/ledger governance, runner system, and continuous evaluation.
