@@ -1,6 +1,6 @@
 # GCP Wiki Home (V47.2)
 
-Welcome to the **Genesis Code Protocol (GCP)** — formerly GRCP. GCP is an AI-native invention protocol that runs entirely in an LLM chat, producing field-test-ready results under checkpoint-gated governance.
+Welcome to the **Genesis Code Protocol (GCP)** — GCP is an AI-native invention protocol that runs entirely in an LLM chat, producing field-test-ready results under checkpoint-gated governance.
 
 **Status:** V47.2 (Dual-Mode + Renumbered Flow)  
 **Repo:** See README for badges, install, and repo map.
