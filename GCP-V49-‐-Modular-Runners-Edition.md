@@ -24,7 +24,7 @@
 
 ---
 
-## V49 Diagrams (embed from repo `images/`)
+## V49 Diagrams 
 
 
 
