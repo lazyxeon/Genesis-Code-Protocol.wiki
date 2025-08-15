@@ -408,6 +408,7 @@ Prompt
 **Gate:** Docs clear and complete; reviewer sign-off.  
 **Artifacts:** `13_docs/OPERATIONAL_README.md`, `USER_GUIDE.md`, `TROUBLESHOOTING.md`, `FAQ.md`.  
 **Prompt:** `[12] Produce and validate docs.`
+
 ---
 
 ### 13 — Deployment Readiness & Safety Case → **C9**
