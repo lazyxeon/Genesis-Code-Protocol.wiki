@@ -25,7 +25,8 @@
 ---
 
 ## V49 Diagrams (embed from repo `images/`)
-> Add these image files to your repo at `images/` (or the wiki’s “Images” area) and the links will render immediately.
+
+
 
 ### Phase Map
 <img width="2379" height="1580" alt="gcp_v49_phase_map" src="https://github.com/user-attachments/assets/1c4a9220-7086-457f-92c9-130b24eba6b1" />
