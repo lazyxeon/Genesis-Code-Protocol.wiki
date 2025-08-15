@@ -166,15 +166,6 @@ Aliases ignore case and minor punctuation. Examples:
 
 ---
 
-## Auto-seeded templates (visual)
-
-> If you committed the images from the repo under `images/`, these render directly here:
-
-![Runner System](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_runners.png)
-![Auto-seeded Templates](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_templates_tree.png)
-
-> Prefer SVG? Replace `.png` with `.svg`. Raw file URLs from the repo work in wiki pages. :contentReference[oaicite:2]{index=2}
-
 ---
 
 ## How runners change the flow (practically)
