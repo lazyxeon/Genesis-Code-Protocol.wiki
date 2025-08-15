@@ -28,22 +28,28 @@
 > Add these image files to your repo at `images/` (or the wiki’s “Images” area) and the links will render immediately.
 
 ### Phase Map
-![Phase Map](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_phase_map.png)
+<img width="2379" height="1580" alt="gcp_v49_phase_map" src="https://github.com/user-attachments/assets/1c4a9220-7086-457f-92c9-130b24eba6b1" />
+
 
 ### Universal Gate Decision Card (Auto Mode UX)
-![Gate UX](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_gate_ux.png)
+<img width="1779" height="1580" alt="gcp_v49_gate_ux (1)" src="https://github.com/user-attachments/assets/b984abd1-53c3-4434-a2ad-09212b07eb4a" />
+
 
 ### Runner System & Alias Examples
-![Runners](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_runners.png)
+<img width="1979" height="1979" alt="gcp_v49_runners" src="https://github.com/user-attachments/assets/afc82f1c-8cdc-4a6a-a817-6d518b637acd" />
+
 
 ### Auto-seeded Templates by Runner
-![Templates](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_templates_tree.png)
+<img width="2379" height="1580" alt="gcp_v49_templates_tree" src="https://github.com/user-attachments/assets/c065b527-5b99-4adf-a205-e58beb0694ab" />
+
 
 ### Evidence TTL (R1/R2/R3)
-![Evidence TTL](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_evidence_ttl.png)
+<img width="1979" height="680" alt="gcp_v49_evidence_ttl" src="https://github.com/user-attachments/assets/bfb6cb53-ee02-4616-89b0-eacec3ac16e0" />
+
 
 ### Packaging & Ledgers (snapshot)
-![Ledgers](https://raw.githubusercontent.com/lazyxeon/Genesis-Code-Protocol/main/images/gcp_v49_ledgers_table.png)
+<img width="2379" height="860" alt="gcp_v49_ledgers_table" src="https://github.com/user-attachments/assets/82a4ccab-8d65-4d65-b132-c79491571ae5" />
+
 
 ---
 
