@@ -538,8 +538,6 @@ Keep rationale codes consistent across cartridges to ease triage.
 
 ---
 
-If you want, I can also generate a **scaffold** for a new cartridge (folders + starter files) and a **GitHub Actions** PR that wires the OPA/SBOM/provenance checks.
-
 [1]: https://openpolicyagent.org/docs?utm_source=chatgpt.com "Introduction"
 [2]: https://openpolicyagent.org/docs/policy-language?utm_source=chatgpt.com "Policy Language"
 [3]: https://opentelemetry.io/docs/?utm_source=chatgpt.com "Documentation"
