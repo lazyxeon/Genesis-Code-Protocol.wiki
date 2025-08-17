@@ -1,9 +1,6 @@
 
 ---
 
-### `Home.md`
-
-```markdown
 # Genesis Code Protocol (GCP) — V49 Flagship (Wiki)
 
 > **GCP V49 Flagship**: an **AI-native, checkpoint-gated invention protocol** that turns a Spark into a **signed, auditable Invention Package** with evidence, provenance, and a verifiable **Exit Wizard** export. Humans can intervene at **Human-Required** gates; otherwise the protocol assumes autonomous execution.
@@ -22,13 +19,10 @@
 
 **Why a Wiki?**  
 - Fast navigation, interlinked topics, and a sidebar. You can edit pages in the browser or locally by cloning the `*.wiki.git` repo. Sidebars/footers are supported via **_Sidebar.md** and **_Footer.md**. :contentReference[oaicite:3]{index=3}
-```
+
 
 ---
 
-### `_Sidebar.md`
-
-```markdown
 # GCP V49 Flagship
 
 - [[Home]]
@@ -60,21 +54,14 @@
   - [[Governance-and-Contributing]]
   - [[Glossary]]
   - [[FAQ]]
-```
 
 ---
 
-### `_Footer.md`
 
-```markdown
 © 2025 Genesis Code Protocol — MIT License. Improve this wiki via PRs/issues. Mermaid diagrams rendered by GitHub’s Markdown engine. :contentReference[oaicite:4]{index=4}
-```
 
 ---
 
-### `Getting-Started.md`
-
-````markdown
 # Getting Started
 
 **Run in chat (LLM-only)**
@@ -85,7 +72,7 @@ Runner(s): <optional>; Cartridge(s): <optional>.
 Objective: <success criteria>.
 Constraints: <hard/soft>; License: MIT; No PII in logs.
 Deliverables: <explicit artifacts>.
-````
+```
 
 **Universal commands**
 
@@ -110,12 +97,8 @@ set auto_gate_preview = on|off
 * Keep tables concise (short phrases). Use regular paragraphs for explanations (GFM best practice). ([[GitHub Docs](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax?utm_source=chatgpt.com)][4])
 * Mermaid diagrams render in Markdown code fences marked `mermaid`. ([[GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams?utm_source=chatgpt.com)][2])
 
-````
-
 ---
 
-### `Phase-Map-and-Gates.md`
-```markdown
 # Phase Map & Gates
 
 **Linear path with checkpoints**
@@ -145,10 +128,11 @@ flowchart TD
   U --> V["14.5 Adv. Shadow → C14.5"]
   V --> W["15 Closeout → C15.1"]
   W --> X["16 Exit Wizard (XW)"]
-````
+```
 
 **Checkpoint index (short)**
 
+```
 * C−0.8: TRIZ/ARIZ
 * C−0.5A: C-K drift
 * C−0.5: Worth-It
@@ -172,20 +156,16 @@ flowchart TD
 * C14.5: Adversary Shadowing
 * C15.1: Archive/Postmortem
 * XW: Exit Wizard
-
-> Mermaid is supported in GitHub wiki pages via fenced blocks with `mermaid`. ([[GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams?utm_source=chatgpt.com)][2])
-
-````
+```
 
 ---
 
-### `Gate-Decision-Card.md`
-```markdown
 # Gate Decision Card (Auto-Mode UX)
 
 **Flow**
 
 ```mermaid
+
 flowchart LR
   S["Auto Mode"] --> C["Gate Decision Card"]
   C --> Q{User override?}
@@ -193,7 +173,8 @@ flowchart LR
   Q -- No  --> A["Execute AI pick"]
   U --> L["Log → DECISION_LEDGER"] --> N["Next checkpoint"]
   A --> L
-````
+
+```
 
 **Fields (short)**
 
@@ -211,12 +192,9 @@ set auto_gate_verbosity = full|brief
 set auto_gate_preview = on|off
 ```
 
-````
-
 ---
 
-### `Runners-and-Cartridges.md`
-```markdown
+
 # Runners & Cartridges (Master Codex)
 
 **Purpose**  
@@ -234,14 +212,13 @@ attach runner code
 attach runner lifesci
 attach cartridge aerospace-do178
 attach cartridge meddevice-iso13485
-````
+```
 
 **Runner pages**
 See dedicated pages for micro-gates, artifacts, metrics, and standards mappings:
 
 * \[\[Runner-Code]] • \[\[Runner-Hardware]] • \[\[Runner-Theory]] • \[\[Runner-OT]] • \[\[Runner-Mobility]] • \[\[Runner-LifeSci]] • \[\[Runner-AgMRV]] • \[\[Runner-FinTech]] • \[\[Runner-Space]] • \[\[Runner-Deep-Sea]] • \[\[Runner-Exotics]]
 
-````
 
 ---
 
@@ -249,8 +226,8 @@ See dedicated pages for micro-gates, artifacts, metrics, and standards mappings:
 
 Each runner page includes: **Scope**, **Micro-gates**, **Artifacts**, **Benchmarks/Standards**, **Risks**, **Exit-ready checks**.
 
-##### `Runner-Code.md`
-```markdown
+---
+
 # Runner — Code
 
 **Scope**  
@@ -275,11 +252,8 @@ SW/ML/agents/SDK/CLI/API.
 
 **Exit-ready**  
 - Rehydration slice passes; SBOM signed; provenance receipts bundled; CLI demo works
-````
 
-##### `Runner-Hardware.md`
 
-```markdown
 # Runner — Hardware
 
 **Scope**  
@@ -301,11 +275,9 @@ EE/ME/embedded, mechatronics.
 
 **Exit-ready**  
 - HIL results logged; provenance + BOM signatures; enclosure of calibration certificates
-```
 
-##### `Runner-Theory.md`
+---
 
-```markdown
 # Runner — Theory
 
 **Scope**  
@@ -321,11 +293,9 @@ Axioms, conjectures, formal proofs.
 
 **Exit-ready**  
 - Proof or bounded confidence; reproducible counterexample search
-```
 
-##### `Runner-OT.md`
+---
 
-```markdown
 # Runner — OT (Industrial & Utilities)
 
 **Scope**  
@@ -341,11 +311,9 @@ PLC/SCADA/DCS; ICS safety and reliability.
 
 **Exit-ready**  
 - Simulated interlocks; change management receipts; audit logs
-```
 
-##### `Runner-Mobility.md`
+---
 
-```markdown
 # Runner — Mobility
 
 **Scope**  
@@ -361,11 +329,9 @@ Auto/Aero/Robotics ECUs & safety.
 
 **Exit-ready**  
 - HIL slice passes; timing budgets met; safety claims evidenced
-```
 
-##### `Runner-LifeSci.md`
+---
 
-```markdown
 # Runner — Life Sciences
 
 **Scope**  
@@ -381,11 +347,9 @@ QMS/CSV contexts.
 
 **Exit-ready**  
 - Signed validation; audit-ready dossier
-```
 
-##### `Runner-AgMRV.md`
+---
 
-```markdown
 # Runner — AgMRV
 
 **Scope**  
@@ -400,11 +364,9 @@ Agriculture measurement, reporting, verification.
 
 **Exit-ready**  
 - Confidence intervals and audit trail complete
-```
 
-##### `Runner-FinTech.md`
+---
 
-```markdown
 # Runner — FinTech
 
 **Scope**  
@@ -419,11 +381,9 @@ Trading, risk, compliance.
 
 **Exit-ready**  
 - Backtest & live shadow pass; compliance verified
-```
 
-##### `Runner-Space.md`
+---
 
-```markdown
 # Runner — Space
 
 **Scope**  
@@ -437,11 +397,9 @@ Space systems, comms, autonomy.
 
 **Exit-ready**  
 - FDIR results; radiation margins documented
-```
 
-##### `Runner-Deep-Sea.md`
+---
 
-```markdown
 # Runner — Deep-Sea
 
 **Scope**  
@@ -455,11 +413,9 @@ Underwater robotics, sensors, comms.
 
 **Exit-ready**  
 - Depth tests pass; nav error within budget
-```
 
-##### `Runner-Exotics.md`
+---
 
-```markdown
 # Runner — Exotics
 
 **Scope**  
@@ -473,13 +429,9 @@ Non-standard domains requiring bespoke safety/ethics gates.
 
 **Exit-ready**  
 - Exception closeout; executive sign-off
-```
 
 ---
 
-### `Artifacts-and-Ledgers.md`
-
-```markdown
 # Artifacts & Ledgers
 
 **Core ledgers**  
@@ -500,13 +452,9 @@ Non-standard domains requiring bespoke safety/ethics gates.
 
 **Export (XW)**  
 - Bundle ZIP/PDF-A with manifests + receipts
-```
 
 ---
 
-### `Evidence-and-Claims.md`
-
-```markdown
 # Evidence & Claims
 
 **Evidence model**  
@@ -520,13 +468,9 @@ Non-standard domains requiring bespoke safety/ethics gates.
 
 **Validation**  
 - C7/C7.Sigma/C7.Repro: statistical sufficiency, variance, reproduction window
-```
 
 ---
 
-### `Reproducibility-and-Rehydration.md`
-
-```markdown
 # Reproducibility & Rehydration
 
 **C7.Repro**  
@@ -538,13 +482,9 @@ Non-standard domains requiring bespoke safety/ethics gates.
 
 **Outputs**  
 - Rehydration report, diff summaries, updated receipts
-```
 
 ---
 
-### `Exit-Wizard.md`
-
-```markdown
 # Exit Wizard (XW)
 
 **Purpose**  
@@ -558,13 +498,9 @@ Package the final artifacts with **provenance and attestations**.
 - Zip all files / select subset  
 - Add transcript & run log digests  
 - Generate release notes
-```
 
 ---
 
-### `Security-and-Provenance.md`
-
-```markdown
 # Security & Provenance
 
 **Supply chain**  
@@ -575,13 +511,9 @@ Package the final artifacts with **provenance and attestations**.
 
 **Wiki note**  
 - Images: PNG/JPEG/GIF supported in wikis; use relative links for repo assets. :contentReference[oaicite:8]{index=8}
-```
 
 ---
 
-### `Governance-and-Contributing.md`
-
-```markdown
 # Governance & Contributing
 
 **Contributions**  
@@ -591,17 +523,9 @@ Package the final artifacts with **provenance and attestations**.
 **Review**  
 - Gate outcomes reproducible; risk/assurance updated  
 - Runner/Cartridge changes remain additive (compatibility)
-```
 
 ---
 
-### `Templates.md`
-
-````markdown
-# Templates (Copy/Paste)
-
-**REPRO_PROTOCOL.md (skeleton)**
-```markdown
 # Repro Protocol
 ## Objective
 ## Environment
@@ -617,7 +541,7 @@ Package the final artifacts with **provenance and attestations**.
 - Primary:
 - Tolerances:
 ## Notes
-````
+
 
 **Gate\_Signals.json (schema sketch)**
 
@@ -663,9 +587,6 @@ Package the final artifacts with **provenance and attestations**.
 
 ---
 
-### `FAQ.md`
-
-````markdown
 # FAQ
 
 **Q: Can I run GCP without file I/O?**  
@@ -676,7 +597,7 @@ A: Make sure the fence starts with ` ```mermaid ` and keep node text short. GitH
 
 **Q: Does the wiki support sidebars/footers?**  
 A: Yes—add **_Sidebar.md** and **_Footer.md** in the wiki. :contentReference[oaicite:10]{index=10}
-````
+
 
 ---
 
