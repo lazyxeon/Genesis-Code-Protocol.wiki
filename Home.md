@@ -21,7 +21,8 @@ This wiki provides version‑agnostic guidance and references for using GCP.  Ea
 - [[GCP‑V50]] – information on the latest flagship edition.
 - [[Master‑Runners‑Codex‑V50]] – summary of V50 runner contracts.
 - [[Cartridges‑Pack‑V50]] – summary of V50 cartridge modules.
-- [[GCP V49 Flagship Edition]] – summary of V49 Flagship Edition.
+- [[GCP V49 Flagship Edition]] – Details of V49 Flagship Edition.
+- [[GCP V49 ‐ Summarized]] – Summary of V49 Flagship Edition
 
 
 ## Editions
